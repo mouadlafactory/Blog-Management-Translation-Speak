@@ -1,0 +1,5 @@
+psycopg2-binary>=2.9.10
+translate==3.6.1
+gTTS==2.5.1
+pygame>=2.5.0
+python-dotenv>=1.0.0
